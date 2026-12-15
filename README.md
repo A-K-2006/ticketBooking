@@ -29,7 +29,7 @@ The application is built with:
 ```text
 src/
 ├── main/
-│   ├── java/com/yash/ticketBooking/
+│   ├── java/com/aryan/ticketBooking/
 │   │   ├── config/
 │   │   │   ├── RabbitMQConfig.java
 │   │   │   ├── RedisConfig.java
@@ -69,7 +69,7 @@ src/
 │   └── resources/
 │       └── application.properties
 ├── test/
-│   └── java/com/yash/ticketBooking/
+│   └── java/com/aryan/ticketBooking/
 │       ├── BookingConcurrencyTest.java
 │       └── TicketBookingApplicationTests.java
 ├── Dockerfile
