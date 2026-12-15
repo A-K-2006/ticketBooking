@@ -399,7 +399,7 @@ Set the following values before running on your host machine:
 
 ```bash
 export SPRING_DATASOURCE_URL=jdbc:postgresql://localhost:5432/ticket_booking
-export SPRING_DATASOURCE_USERNAME=yashogale
+export SPRING_DATASOURCE_USERNAME=aryanogale
 export SPRING_DATASOURCE_PASSWORD=your_password
 export SPRING_DATA_REDIS_HOST=localhost
 export SPRING_RABBITMQ_HOST=localhost
